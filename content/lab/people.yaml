@@ -17,8 +17,15 @@
         affiliation: "UT Austin",
       }
     - {
+        name: "Gaurav Kamath",
+        role: "Postdoc (co-advised with Kyle Mahowald)",
+        photo: "/img/people/gaurav.jpg",
+        href: "https://grvkamath.github.io/",
+        affiliation: "UT Austin",
+      }
+    - {
         name: "Chan Young Jung",
-        role: "PhD Student (co-advised with Jessy Li)",
+        role: "PhD Student",
         photo: "/img/people/chanyoungjung.png",
         href: ".",
         affiliation: "UT Austin",

@@ -9482,7 +9482,7 @@ div.alert-caution > div:first-child::before {
 
 /* scrollable "Recent News" box on the homepage */
 .news-scroll {
-  max-height: 340px;
+  max-height: 480px;
   overflow-y: auto;
   padding: 14px 18px;
   background: rgba(27, 108, 168, 0.06);
